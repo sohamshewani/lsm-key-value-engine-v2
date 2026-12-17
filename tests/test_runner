@@ -1,0 +1,11 @@
+// This is a simple test runner for the LSM key-value engine in C
+// It will compile and run all test cases
+
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+
+int main(int argc, char *argv[]) {
+    int result = system("make check");
+    return result;
+}
